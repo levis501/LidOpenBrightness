@@ -1,0 +1,4 @@
+# ACPI event handler for lid open
+# This file goes in /etc/acpi/events/
+event=button/lid.*
+action=/usr/local/bin/lid-brightness-handler.sh
